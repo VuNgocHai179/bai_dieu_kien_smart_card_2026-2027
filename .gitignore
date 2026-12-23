@@ -1,0 +1,10 @@
+# Tai lieu, khong dua len repo
+*.pdf
+*.docx
+~$*
+ket-qua-jcide/
+
+# File sinh ra khi build
+bin/
+.jcide/
+*.class
